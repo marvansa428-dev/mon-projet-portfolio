@@ -1,0 +1,107 @@
+.profil{
+    margin-top: 20px;
+    height: 400px;
+    width: 25%;
+    margin: 0 auto;
+    margin-top: 40px;
+    border-radius: 5px;
+    background-color: #124170;
+    padding: 20px; 
+}
+.photo{
+    display: flex;
+    width: 150px;
+    height: 150px;
+    border-radius: 100px;
+    margin: 0 auto;
+    margin-top: 30px;
+}
+.nom{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    margin-top: 30px;
+    font-size: 30px;
+}
+.job{
+    font-size: 20px;
+    text-align: center;
+    justify-content: center;
+    width: 200px;
+    height: 50px;
+    align-content: center;
+    margin: 0 auto;
+    margin-top: 30px;
+    border-radius: 10px;
+    background-color: #AAFFC7;  
+}
+.job:hover{
+    transform: scale(0.9);
+}
+
+.présentation{
+    width: 500px;
+    text-align: center;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+    margin: 0 auto;
+}
+.conteneur-haut{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 100px;
+    margin-left: 70px;
+    margin-right: 70px;
+}
+.box1{
+    padding: 20px;
+    border-radius: 5px;
+    background-color: #67C090;
+    box-shadow: inset 2px 2px 2px #AAFFC7;
+}
+.box1:hover{
+    transform: scale(1.1) translateY(-2px);
+    
+}
+.conteneur-bas{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    margin-top: 20px;
+    gap: 100px;
+    margin-left: 70px;
+    margin-right: 70px;  
+}
+    
+.box2{
+    padding: 20px;
+    border-radius: 5px;
+    background-color: #67C090;
+     box-shadow: inset 2px 2px 2px #AAFFC7;
+}
+.box2:hover{
+    transform: scale(1.1) translateY(-2px);
+}
+button{
+    width: 200px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    font-size: 18px;
+    border-radius: 5px;
+    background-color: #AAFFC7;
+    opacity: 1;
+
+}
+button:hover{
+transform: scale(0.9);
+opacity: 0.5;
+}
+.bouton{
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

@@ -1,0 +1,32 @@
+@media (max-width:800px){
+    body{
+        font-size: 12px;
+    }
+    img{
+        max-width: 100%;
+        height: auto;
+    }
+    .job{
+        width: 200px;
+        height: auto;
+
+    }
+    .profil{
+        width: auto;
+        height: auto;
+    }
+    .présentation{
+        width: auto;
+        height: auto;
+    }
+    .conteneur-haut{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+    .conteneur-bas{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+}

@@ -1,0 +1,36 @@
+body{
+    margin: 0;
+    background-color: #215B63;
+    padding-top: 70px;
+}
+.navbar{
+    width: 60%;
+    height: 60px;
+    margin: 0 auto;
+    background-color: #124170;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+    left: 20%;
+    box-shadow: inset 2px 2px 2px #AAFFC7;
+}
+.men:hover{
+    transform: scale(0.9);
+}
+img{
+    height: 40px;
+    width: 40px;
+}
+.icone-nav{
+    display: flex;
+    justify-content: space-between; 
+}
+.logo{
+    height: 60px;
+    align-content: center;
+    margin-left: 3px; 
+}
+.menu{
+    align-content: center;
+    margin-left: 3px;
+}
